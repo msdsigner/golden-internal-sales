@@ -1,5 +1,5 @@
 {
-    "last_updated": "December 7, 2026 - 11:40 AM EST",
+    "last_updated": "December 7, 2026 - 1:12 PM EST",
     "publish_pricing": true,
     "items": [
         {
@@ -59,7 +59,7 @@
             "parent_category": "Home & Office",
             "sub_category": "Alarm Clocks",
             "price": "18.00",
-            "available": 20,
+            "available": 14,
             "image": "images/CR1860D.png"
         },
         {
@@ -71,16 +71,6 @@
             "price": "24.00",
             "available": 84,
             "image": "images/HPXSPBT14.png"
-        },
-        {
-            "id": "RC551",
-            "name": "RCA Digital Radio Alarm Clock",
-            "category": "Alarm Clocks",
-            "parent_category": "Home & Office",
-            "sub_category": "Alarm Clocks",
-            "price": "17.00",
-            "available": 7,
-            "image": "images/RC551.png"
         },
         {
             "id": "WAC5-1002-BLK",
@@ -359,7 +349,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Blenders & Mixers",
             "price": "30.00",
-            "available": 49,
+            "available": 45,
             "image": "images/JB-220B.png"
         },
         {
@@ -429,7 +419,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Blenders & Mixers",
             "price": "15.00",
-            "available": 57,
+            "available": 51,
             "image": "images/MC-102BK.png"
         },
         {
@@ -1419,7 +1409,7 @@
             "parent_category": "Audio",
             "sub_category": "Bluetooth Speakers",
             "price": "25.00",
-            "available": 20,
+            "available": 18,
             "image": "images/RXC-2BT.png"
         },
         {
@@ -1699,7 +1689,7 @@
             "parent_category": "Audio",
             "sub_category": "Boombox",
             "price": "45.00",
-            "available": 16,
+            "available": 10,
             "image": "images/J-230BT-BLK.png"
         },
         {
@@ -1709,7 +1699,7 @@
             "parent_category": "Audio",
             "sub_category": "Boombox",
             "price": "45.00",
-            "available": 28,
+            "available": 25,
             "image": "images/J-230BT-BLU.png"
         },
         {
@@ -1719,7 +1709,7 @@
             "parent_category": "Audio",
             "sub_category": "Boombox",
             "price": "45.00",
-            "available": 15,
+            "available": 12,
             "image": "images/J-230BT-RED.png"
         },
         {
@@ -1749,7 +1739,7 @@
             "parent_category": "Audio",
             "sub_category": "Boombox",
             "price": "32.00",
-            "available": 117,
+            "available": 112,
             "image": "images/PRCD667.png"
         },
         {
@@ -1759,7 +1749,7 @@
             "parent_category": "Audio",
             "sub_category": "Boombox",
             "price": "50.00",
-            "available": 42,
+            "available": 37,
             "image": "images/PRCDT588.png"
         },
         {
@@ -1789,18 +1779,8 @@
             "parent_category": "Electronics",
             "sub_category": "CD Players",
             "price": "26.00",
-            "available": 18,
-            "image": "images/CD-60R.png"
-        },
-        {
-            "id": "NPB-431",
-            "name": "NAXA Portable MP3/CD Player with PLL FM",
-            "category": "CD Players",
-            "parent_category": "Electronics",
-            "sub_category": "CD Players",
-            "price": "70.00",
             "available": 6,
-            "image": "images/NPB-431.png"
+            "image": "images/CD-60R.png"
         },
         {
             "id": "VH26HHR",
@@ -2299,7 +2279,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Coffee & Tea",
             "price": "18.00",
-            "available": 428,
+            "available": 422,
             "image": "images/WCF1-1007-BLK.png"
         },
         {
@@ -2419,7 +2399,7 @@
             "parent_category": "Audio",
             "sub_category": "Earphones",
             "price": "9.00",
-            "available": 70,
+            "available": 67,
             "image": "images/BT752.png"
         },
         {
@@ -2569,7 +2549,7 @@
             "parent_category": "Audio",
             "sub_category": "Earphones",
             "price": "9.00",
-            "available": 25,
+            "available": 22,
             "image": "images/HPXBT751.png"
         },
         {
@@ -2639,7 +2619,7 @@
             "parent_category": "Audio",
             "sub_category": "Earphones",
             "price": "15.00",
-            "available": 37,
+            "available": 34,
             "image": "images/HPXBT999BK.png"
         },
         {
@@ -2659,7 +2639,7 @@
             "parent_category": "Audio",
             "sub_category": "Earphones",
             "price": "20.00",
-            "available": 95,
+            "available": 92,
             "image": "images/HPXBTA200.png"
         },
         {
@@ -2669,7 +2649,7 @@
             "parent_category": "Audio",
             "sub_category": "Earphones",
             "price": "20.00",
-            "available": 44,
+            "available": 41,
             "image": "images/HPXBTA335.png"
         },
         {
@@ -4309,7 +4289,7 @@
             "parent_category": "Major Appliances",
             "sub_category": "Laundry",
             "price": "300.00",
-            "available": 128,
+            "available": 125,
             "image": "images/FW50-518A.png"
         },
         {
@@ -4529,7 +4509,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Microwaves",
             "price": "60.00",
-            "available": 11,
+            "available": 6,
             "image": "images/B20PXP78-A70B.png"
         },
         {
@@ -4539,7 +4519,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Microwaves",
             "price": "60.00",
-            "available": 37,
+            "available": 34,
             "image": "images/B20PXP78-A70W.png"
         },
         {
@@ -4549,7 +4529,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Microwaves",
             "price": "95.00",
-            "available": 32,
+            "available": 30,
             "image": "images/MT09V1B.png"
         },
         {
@@ -4599,7 +4579,7 @@
             "parent_category": "Refurbished",
             "sub_category": "Microwaves",
             "price": "100.00",
-            "available": 21,
+            "available": 20,
             "image": "images/NNSU64LBC-RBO.png"
         },
         {
@@ -4679,7 +4659,7 @@
             "parent_category": "Electronics",
             "sub_category": "Multimedia Players",
             "price": "100.00",
-            "available": 17,
+            "available": 14,
             "image": "images/PDT-309DTV.png"
         },
         {
@@ -5059,7 +5039,7 @@
             "parent_category": "Electronics",
             "sub_category": "Projectors",
             "price": "30.00",
-            "available": 10,
+            "available": 8,
             "image": "images/HPNPRMN1.png"
         },
         {
@@ -5139,18 +5119,8 @@
             "parent_category": "Audio",
             "sub_category": "Radios",
             "price": "9.00",
-            "available": 42,
+            "available": 36,
             "image": "images/R-16.png"
-        },
-        {
-            "id": "R-24",
-            "name": "QFX AM/FM/SW Radio",
-            "category": "Radios",
-            "parent_category": "Audio",
-            "sub_category": "Radios",
-            "price": "13.00",
-            "available": 7,
-            "image": "images/R-24.png"
         },
         {
             "id": "R-333BT-BLK",
@@ -5159,7 +5129,7 @@
             "parent_category": "Audio",
             "sub_category": "Radios",
             "price": "25.00",
-            "available": 19,
+            "available": 13,
             "image": "images/R-333BT-BLK.png"
         },
         {
@@ -5169,7 +5139,7 @@
             "parent_category": "Audio",
             "sub_category": "Radios",
             "price": "28.00",
-            "available": 62,
+            "available": 59,
             "image": "images/R-334BT-BLK.png"
         },
         {
@@ -5179,7 +5149,7 @@
             "parent_category": "Audio",
             "sub_category": "Radios",
             "price": "28.00",
-            "available": 25,
+            "available": 22,
             "image": "images/R-334BT-BLU.png"
         },
         {
@@ -5189,18 +5159,8 @@
             "parent_category": "Audio",
             "sub_category": "Radios",
             "price": "28.00",
-            "available": 21,
+            "available": 18,
             "image": "images/R-334BT-RED.png"
-        },
-        {
-            "id": "RETRO-10",
-            "name": "QFX Retro Radio AM/FM",
-            "category": "Radios",
-            "parent_category": "Audio",
-            "sub_category": "Radios",
-            "price": "12.00",
-            "available": 9,
-            "image": "images/RETRO-10.png"
         },
         {
             "id": "RX-3",
@@ -5209,7 +5169,7 @@
             "parent_category": "Audio",
             "sub_category": "Radios",
             "price": "8.00",
-            "available": 82,
+            "available": 70,
             "image": "images/RX-3.png"
         },
         {
@@ -5309,7 +5269,7 @@
             "parent_category": "Electronics",
             "sub_category": "Remotes",
             "price": "9.00",
-            "available": 74,
+            "available": 66,
             "image": "images/TKTC6GB.png"
         },
         {
