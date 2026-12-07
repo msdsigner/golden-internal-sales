@@ -1,5 +1,5 @@
 {
-    "last_updated": "December 4, 2026 - 1:13 PM EST",
+    "last_updated": "December 7, 2026 - 10:20 AM EST",
     "publish_pricing": true,
     "items": [
         {
@@ -4419,7 +4419,7 @@
             "parent_category": "Refurbished",
             "sub_category": "Heaters",
             "price": "30.00",
-            "available": 7,
+            "available": 58,
             "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
         },
         {
@@ -4439,7 +4439,7 @@
             "parent_category": "Refurbished",
             "sub_category": "Heaters",
             "price": "30.00",
-            "available": 6,
+            "available": 57,
             "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
         },
         {
@@ -4461,6 +4461,16 @@
             "price": "50.00",
             "available": 4,
             "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
+            "id": "NT15-20A/G",
+            "name": "Aikoper Space Heater, 1500W Electric Heater Indoor Portable with Thermostat",
+            "category": "Heaters",
+            "parent_category": "Climate Control",
+            "sub_category": "Heaters",
+            "price": "23.00",
+            "available": 2,
+            "image": "images/NT15-20A-G.png"
         },
         {
             "id": "PH-19J/ROA",
@@ -5189,7 +5199,7 @@
             "parent_category": "Major Appliances",
             "sub_category": "Laundry",
             "price": "360.00",
-            "available": 80,
+            "available": 78,
             "image": "images/FW100-1388AS.png"
         },
         {
@@ -5199,7 +5209,7 @@
             "parent_category": "Major Appliances",
             "sub_category": "Laundry",
             "price": "300.00",
-            "available": 130,
+            "available": 128,
             "image": "images/FW50-518A.png"
         },
         {
@@ -5233,14 +5243,34 @@
             "image": "images/SM-720-2000.png"
         },
         {
+            "id": "SM-720-3000",
+            "name": "Emerald LED 30ft Strip Light with Remote",
+            "category": "Lighting",
+            "parent_category": "Electronics",
+            "sub_category": "Lighting",
+            "price": "12.00",
+            "available": 1,
+            "image": "images/SM-720-3000.png"
+        },
+        {
             "id": "SM-720-5000",
             "name": "Emerald LED 50ft Strip Lights",
             "category": "Lighting",
             "parent_category": "Electronics",
             "sub_category": "Lighting",
             "price": "16.00",
-            "available": 164,
+            "available": 165,
             "image": "images/SM-720-5000.png"
+        },
+        {
+            "id": "SM-720-7500",
+            "name": "Emerald LED 75ft Strip Lights",
+            "category": "Lighting",
+            "parent_category": "Electronics",
+            "sub_category": "Lighting",
+            "price": "18.00",
+            "available": 2,
+            "image": "images/SM-720-7500.png"
         },
         {
             "id": "JL10003WL-WU",
