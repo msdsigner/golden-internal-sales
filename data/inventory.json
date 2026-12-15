@@ -1,5 +1,5 @@
 {
-    "last_updated": "December 14, 2026 - 1:12 PM EST",
+    "last_updated": "December 15, 2026 - 1:54 PM EST",
     "publish_pricing": true,
     "items": [
         {
@@ -49,7 +49,7 @@
             "parent_category": "Home & Office",
             "sub_category": "Alarm Clocks",
             "price": "24.00",
-            "available": 70,
+            "available": 62,
             "image": "images/HPXSPBT14.png"
         },
         {
@@ -59,7 +59,7 @@
             "parent_category": "Electronics",
             "sub_category": "Antennas",
             "price": "5.00",
-            "available": 113,
+            "available": 110,
             "image": "images/ANT-100.png"
         },
         {
@@ -69,7 +69,7 @@
             "parent_category": "Electronics",
             "sub_category": "Antennas",
             "price": "12.00",
-            "available": 128,
+            "available": 125,
             "image": "images/ANT-101.png"
         },
         {
@@ -79,7 +79,7 @@
             "parent_category": "Electronics",
             "sub_category": "Antennas",
             "price": "5.00",
-            "available": 113,
+            "available": 100,
             "image": "images/ANT-22.png"
         },
         {
@@ -89,7 +89,7 @@
             "parent_category": "Electronics",
             "sub_category": "Antennas",
             "price": "15.00",
-            "available": 80,
+            "available": 77,
             "image": "images/ANT1080E.png"
         },
         {
@@ -119,7 +119,7 @@
             "parent_category": "Electronics",
             "sub_category": "Antennas",
             "price": "28.00",
-            "available": 99,
+            "available": 90,
             "image": "images/ANTD4E.png"
         },
         {
@@ -179,7 +179,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Blenders & Mixers",
             "price": "13.90",
-            "available": 70,
+            "available": 64,
             "image": "images/CE-BL029.png"
         },
         {
@@ -189,7 +189,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Blenders & Mixers",
             "price": "28.00",
-            "available": 17,
+            "available": 10,
             "image": "images/CE-BL229.png"
         },
         {
@@ -269,7 +269,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Blenders & Mixers",
             "price": "15.00",
-            "available": 59,
+            "available": 57,
             "image": "images/HM-48B.png"
         },
         {
@@ -279,7 +279,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Blenders & Mixers",
             "price": "15.00",
-            "available": 37,
+            "available": 35,
             "image": "images/HM-48R.png"
         },
         {
@@ -299,7 +299,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Blenders & Mixers",
             "price": "22.00",
-            "available": 89,
+            "available": 81,
             "image": "images/JB-191BK.png"
         },
         {
@@ -309,7 +309,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Blenders & Mixers",
             "price": "22.00",
-            "available": 32,
+            "available": 30,
             "image": "images/JB-191W.png"
         },
         {
@@ -319,7 +319,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Blenders & Mixers",
             "price": "30.00",
-            "available": 17,
+            "available": 13,
             "image": "images/JB-220B.png"
         },
         {
@@ -329,7 +329,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Blenders & Mixers",
             "price": "30.00",
-            "available": 54,
+            "available": 50,
             "image": "images/JB-220W.png"
         },
         {
@@ -339,7 +339,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Blenders & Mixers",
             "price": "35.00",
-            "available": 75,
+            "available": 59,
             "image": "images/JB-920B.png"
         },
         {
@@ -349,7 +349,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Blenders & Mixers",
             "price": "35.00",
-            "available": 33,
+            "available": 27,
             "image": "images/JB-920R.png"
         },
         {
@@ -359,7 +359,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Blenders & Mixers",
             "price": "35.00",
-            "available": 111,
+            "available": 102,
             "image": "images/JB-920W.png"
         },
         {
@@ -369,7 +369,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Blenders & Mixers",
             "price": "50.00",
-            "available": 28,
+            "available": 24,
             "image": "images/JBS-500BK.png"
         },
         {
@@ -379,7 +379,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Blenders & Mixers",
             "price": "15.00",
-            "available": 22,
+            "available": 18,
             "image": "images/MC-102BK.png"
         },
         {
@@ -399,7 +399,7 @@
             "parent_category": "Refurbished",
             "sub_category": "Blenders & Mixers",
             "price": "1.00",
-            "available": 12,
+            "available": 8,
             "image": "images/R56202-RBO.png"
         },
         {
@@ -409,7 +409,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Blenders & Mixers",
             "price": "28.00",
-            "available": 28,
+            "available": 22,
             "image": "images/RJB-100BK.png"
         },
         {
@@ -429,7 +429,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Blenders & Mixers",
             "price": "40.00",
-            "available": 16,
+            "available": 12,
             "image": "images/SM-1153.png"
         },
         {
@@ -449,7 +449,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Blenders & Mixers",
             "price": "16.00",
-            "available": 71,
+            "available": 69,
             "image": "images/WBL1-1010-BLK.png"
         },
         {
@@ -469,7 +469,7 @@
             "parent_category": "Audio",
             "sub_category": "Bluetooth Speakers",
             "price": "36.00",
-            "available": 18,
+            "available": 17,
             "image": "images/ABX-1220R.png"
         },
         {
@@ -479,7 +479,7 @@
             "parent_category": "Audio",
             "sub_category": "Bluetooth Speakers",
             "price": "80.00",
-            "available": 37,
+            "available": 36,
             "image": "images/ABX-1550S.png"
         },
         {
@@ -489,7 +489,7 @@
             "parent_category": "Audio",
             "sub_category": "Bluetooth Speakers",
             "price": "70.00",
-            "available": 20,
+            "available": 19,
             "image": "images/ABX-160R.png"
         },
         {
@@ -499,7 +499,7 @@
             "parent_category": "Audio",
             "sub_category": "Bluetooth Speakers",
             "price": "120.00",
-            "available": 7,
+            "available": 6,
             "image": "images/ABX-214R.png"
         },
         {
@@ -509,7 +509,7 @@
             "parent_category": "Audio",
             "sub_category": "Bluetooth Speakers",
             "price": "13.00",
-            "available": 62,
+            "available": 61,
             "image": "images/ABX-810R.png"
         },
         {
@@ -519,7 +519,7 @@
             "parent_category": "Audio",
             "sub_category": "Bluetooth Speakers",
             "price": "33.00",
-            "available": 148,
+            "available": 147,
             "image": "images/ABX-82S.png"
         },
         {
@@ -539,7 +539,7 @@
             "parent_category": "Audio",
             "sub_category": "Bluetooth Speakers",
             "price": "13.00",
-            "available": 9,
+            "available": 7,
             "image": "images/BT-1010-BLU.png"
         },
         {
@@ -549,7 +549,7 @@
             "parent_category": "Audio",
             "sub_category": "Bluetooth Speakers",
             "price": "13.00",
-            "available": 18,
+            "available": 16,
             "image": "images/BT-1010-RED.png"
         },
         {
@@ -569,7 +569,7 @@
             "parent_category": "Audio",
             "sub_category": "Bluetooth Speakers",
             "price": "22.00",
-            "available": 12,
+            "available": 11,
             "image": "images/BT-1934-BLK.png"
         },
         {
@@ -579,7 +579,7 @@
             "parent_category": "Audio",
             "sub_category": "Bluetooth Speakers",
             "price": "22.00",
-            "available": 17,
+            "available": 16,
             "image": "images/BT-1934-IVY.png"
         },
         {
@@ -619,7 +619,7 @@
             "parent_category": "Audio",
             "sub_category": "Bluetooth Speakers",
             "price": "18.00",
-            "available": 11,
+            "available": 9,
             "image": "images/BT-2024-BLK.png"
         },
         {
@@ -639,7 +639,7 @@
             "parent_category": "Audio",
             "sub_category": "Bluetooth Speakers",
             "price": "10.00",
-            "available": 64,
+            "available": 62,
             "image": "images/BT-220.png"
         },
         {
@@ -659,7 +659,7 @@
             "parent_category": "Audio",
             "sub_category": "Bluetooth Speakers",
             "price": "13.00",
-            "available": 118,
+            "available": 116,
             "image": "images/BT-27.png"
         },
         {
@@ -729,7 +729,7 @@
             "parent_category": "Audio",
             "sub_category": "Bluetooth Speakers",
             "price": "40.00",
-            "available": 73,
+            "available": 71,
             "image": "images/BT-620.png"
         },
         {
@@ -739,7 +739,7 @@
             "parent_category": "Audio",
             "sub_category": "Bluetooth Speakers",
             "price": "13.00",
-            "available": 7,
+            "available": 6,
             "image": "images/BT-64-BLK.png"
         },
         {
@@ -769,7 +769,7 @@
             "parent_category": "Audio",
             "sub_category": "Bluetooth Speakers",
             "price": "8.00",
-            "available": 133,
+            "available": 132,
             "image": "images/BT248B.png"
         },
         {
@@ -779,7 +779,7 @@
             "parent_category": "Audio",
             "sub_category": "Bluetooth Speakers",
             "price": "8.00",
-            "available": 153,
+            "available": 152,
             "image": "images/BT248R.png"
         },
         {
@@ -789,7 +789,7 @@
             "parent_category": "Audio",
             "sub_category": "Bluetooth Speakers",
             "price": "100.00",
-            "available": 37,
+            "available": 36,
             "image": "images/BTSPK145.png"
         },
         {
@@ -799,7 +799,7 @@
             "parent_category": "Audio",
             "sub_category": "Bluetooth Speakers",
             "price": "150.00",
-            "available": 27,
+            "available": 25,
             "image": "images/BTSPK149.png"
         },
         {
@@ -809,7 +809,7 @@
             "parent_category": "Audio",
             "sub_category": "Bluetooth Speakers",
             "price": "13.00",
-            "available": 62,
+            "available": 60,
             "image": "images/BTSPK154.png"
         },
         {
@@ -879,7 +879,7 @@
             "parent_category": "Audio",
             "sub_category": "Bluetooth Speakers",
             "price": "12.00",
-            "available": 149,
+            "available": 146,
             "image": "images/BX627K.png"
         },
         {
@@ -889,7 +889,7 @@
             "parent_category": "Audio",
             "sub_category": "Bluetooth Speakers",
             "price": "12.00",
-            "available": 188,
+            "available": 185,
             "image": "images/BX627R.png"
         },
         {
@@ -949,7 +949,7 @@
             "parent_category": "Audio",
             "sub_category": "Bluetooth Speakers",
             "price": "65.00",
-            "available": 40,
+            "available": 38,
             "image": "images/E-B9.png"
         },
         {
@@ -979,7 +979,7 @@
             "parent_category": "Audio",
             "sub_category": "Bluetooth Speakers",
             "price": "31.00",
-            "available": 80,
+            "available": 79,
             "image": "images/FBX816SM.png"
         },
         {
@@ -989,7 +989,7 @@
             "parent_category": "Audio",
             "sub_category": "Bluetooth Speakers",
             "price": "30.00",
-            "available": 81,
+            "available": 80,
             "image": "images/FBX833KM.png"
         },
         {
@@ -1019,7 +1019,7 @@
             "parent_category": "Audio",
             "sub_category": "Bluetooth Speakers",
             "price": "10.00",
-            "available": 59,
+            "available": 51,
             "image": "images/HPXBT701.png"
         },
         {
@@ -1029,7 +1029,7 @@
             "parent_category": "Audio",
             "sub_category": "Bluetooth Speakers",
             "price": "10.00",
-            "available": 32,
+            "available": 29,
             "image": "images/HPXBT702.png"
         },
         {
@@ -1039,7 +1039,7 @@
             "parent_category": "Audio",
             "sub_category": "Bluetooth Speakers",
             "price": "10.00",
-            "available": 64,
+            "available": 59,
             "image": "images/HPXBT705.png"
         },
         {
@@ -1069,7 +1069,7 @@
             "parent_category": "Audio",
             "sub_category": "Bluetooth Speakers",
             "price": "7.00",
-            "available": 158,
+            "available": 154,
             "image": "images/HPXSPBTRGB.png"
         },
         {
@@ -1119,7 +1119,7 @@
             "parent_category": "Audio",
             "sub_category": "Bluetooth Speakers",
             "price": "55.00",
-            "available": 29,
+            "available": 28,
             "image": "images/MPX-12.png"
         },
         {
@@ -1129,7 +1129,7 @@
             "parent_category": "Audio",
             "sub_category": "Bluetooth Speakers",
             "price": "12.00",
-            "available": 42,
+            "available": 39,
             "image": "images/MPX-65.png"
         },
         {
@@ -1139,7 +1139,7 @@
             "parent_category": "Audio",
             "sub_category": "Bluetooth Speakers",
             "price": "15.00",
-            "available": 54,
+            "available": 45,
             "image": "images/MPX-8.png"
         },
         {
@@ -1149,7 +1149,7 @@
             "parent_category": "Audio",
             "sub_category": "Bluetooth Speakers",
             "price": "20.00",
-            "available": 58,
+            "available": 51,
             "image": "images/MPX-802.png"
         },
         {
@@ -1159,7 +1159,7 @@
             "parent_category": "Audio",
             "sub_category": "Bluetooth Speakers",
             "price": "16.00",
-            "available": 122,
+            "available": 116,
             "image": "images/MPX-803.png"
         },
         {
@@ -1189,7 +1189,7 @@
             "parent_category": "Audio",
             "sub_category": "Bluetooth Speakers",
             "price": "100.00",
-            "available": 50,
+            "available": 47,
             "image": "images/PBX-1503SM.png"
         },
         {
@@ -1209,7 +1209,7 @@
             "parent_category": "Audio",
             "sub_category": "Bluetooth Speakers",
             "price": "80.00",
-            "available": 93,
+            "available": 92,
             "image": "images/PBX-151SM.png"
         },
         {
@@ -1259,7 +1259,7 @@
             "parent_category": "Audio",
             "sub_category": "Bluetooth Speakers",
             "price": "30.00",
-            "available": 151,
+            "available": 141,
             "image": "images/PBX-68SM.png"
         },
         {
@@ -1573,26 +1573,6 @@
             "image": "images/XL-4120.png"
         },
         {
-            "id": "EPB-3002",
-            "name": "Emerson BT Boombox cass-AM/FM-CD-MP3",
-            "category": "Boombox",
-            "parent_category": "Audio",
-            "sub_category": "Boombox",
-            "price": "117.00",
-            "available": 7,
-            "image": "images/EPB-3002.png"
-        },
-        {
-            "id": "J-230BT-BLK",
-            "name": "QFX Radio Cassette Recorder - Black",
-            "category": "Boombox",
-            "parent_category": "Audio",
-            "sub_category": "Boombox",
-            "price": "45.00",
-            "available": 6,
-            "image": "images/J-230BT-BLK.png"
-        },
-        {
             "id": "J-230BT-BLU",
             "name": "QFX Radio Cassette Recorder - Blue",
             "category": "Boombox",
@@ -1603,23 +1583,13 @@
             "image": "images/J-230BT-BLU.png"
         },
         {
-            "id": "J-250BT-BLK",
-            "name": "QFX Portable CD Player and Cassette Recorder BT + AM/FM Radio Boombox, Black",
-            "category": "Boombox",
-            "parent_category": "Audio",
-            "sub_category": "Boombox",
-            "price": "85.00",
-            "available": 7,
-            "image": "images/J-250BT-BLK.png"
-        },
-        {
             "id": "J-290BT-BLK",
             "name": "QFX Portable CD Player and Cassette Recorder + BT Boombox, Black",
             "category": "Boombox",
             "parent_category": "Audio",
             "sub_category": "Boombox",
             "price": "60.00",
-            "available": 20,
+            "available": 18,
             "image": "images/J-290BT-BLK.png"
         },
         {
@@ -1629,7 +1599,7 @@
             "parent_category": "Audio",
             "sub_category": "Boombox",
             "price": "32.00",
-            "available": 98,
+            "available": 89,
             "image": "images/PRCD667.png"
         },
         {
@@ -1639,7 +1609,7 @@
             "parent_category": "Audio",
             "sub_category": "Boombox",
             "price": "50.00",
-            "available": 34,
+            "available": 33,
             "image": "images/PRCDT588.png"
         },
         {
@@ -1649,7 +1619,7 @@
             "parent_category": "Audio",
             "sub_category": "Boombox",
             "price": "23.00",
-            "available": 70,
+            "available": 68,
             "image": "images/PRCST100.png"
         },
         {
@@ -1669,7 +1639,7 @@
             "parent_category": "Electronics",
             "sub_category": "Cables",
             "price": "6.00",
-            "available": 1233,
+            "available": 1229,
             "image": "images/VH26HHR.png"
         },
         {
@@ -1789,7 +1759,7 @@
             "parent_category": "Electronics",
             "sub_category": "Chargers",
             "price": "6.00",
-            "available": 295,
+            "available": 292,
             "image": "images/ADP-101.png"
         },
         {
@@ -1859,7 +1829,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Coffee & Tea",
             "price": "22.00",
-            "available": 29,
+            "available": 19,
             "image": "images/CE-CM249.png"
         },
         {
@@ -1879,7 +1849,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Coffee & Tea",
             "price": "17.00",
-            "available": 50,
+            "available": 44,
             "image": "images/CG-158B.png"
         },
         {
@@ -1899,7 +1869,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Coffee & Tea",
             "price": "17.00",
-            "available": 60,
+            "available": 58,
             "image": "images/CG-158W.png"
         },
         {
@@ -1939,7 +1909,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Coffee & Tea",
             "price": "25.00",
-            "available": 44,
+            "available": 42,
             "image": "images/KT-1900R.png"
         },
         {
@@ -1969,7 +1939,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Coffee & Tea",
             "price": "20.00",
-            "available": 202,
+            "available": 192,
             "image": "images/SM-KET-1368.png"
         },
         {
@@ -1979,7 +1949,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Coffee & Tea",
             "price": "20.00",
-            "available": 213,
+            "available": 207,
             "image": "images/SM-KET-1377-B.png"
         },
         {
@@ -1989,7 +1959,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Coffee & Tea",
             "price": "20.00",
-            "available": 249,
+            "available": 243,
             "image": "images/SM-KET-1386.png"
         },
         {
@@ -2019,7 +1989,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Coffee & Tea",
             "price": "15.00",
-            "available": 21,
+            "available": 19,
             "image": "images/TS-1045BK.png"
         },
         {
@@ -2049,7 +2019,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Coffee & Tea",
             "price": "20.00",
-            "available": 15,
+            "available": 10,
             "image": "images/TS-112B.png"
         },
         {
@@ -2099,7 +2069,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Coffee & Tea",
             "price": "24.00",
-            "available": 59,
+            "available": 55,
             "image": "images/TS-215BK.png"
         },
         {
@@ -2149,7 +2119,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Coffee & Tea",
             "price": "18.00",
-            "available": 369,
+            "available": 349,
             "image": "images/WCF1-1007-BLK.png"
         },
         {
@@ -2359,7 +2329,7 @@
             "parent_category": "Audio",
             "sub_category": "Earphones",
             "price": "8.00",
-            "available": 60,
+            "available": 54,
             "image": "images/HP-E180-BLK.png"
         },
         {
@@ -2369,7 +2339,7 @@
             "parent_category": "Audio",
             "sub_category": "Earphones",
             "price": "8.00",
-            "available": 77,
+            "available": 71,
             "image": "images/HP-E180-WHT.png"
         },
         {
@@ -2379,7 +2349,7 @@
             "parent_category": "Audio",
             "sub_category": "Earphones",
             "price": "4.00",
-            "available": 90,
+            "available": 78,
             "image": "images/HPSHM165.png"
         },
         {
@@ -2409,7 +2379,7 @@
             "parent_category": "Audio",
             "sub_category": "Earphones",
             "price": "3.00",
-            "available": 186,
+            "available": 174,
             "image": "images/HPSHO228.png"
         },
         {
@@ -2429,7 +2399,7 @@
             "parent_category": "Audio",
             "sub_category": "Earphones",
             "price": "9.00",
-            "available": 78,
+            "available": 66,
             "image": "images/HPXBT957C.png"
         },
         {
@@ -2439,7 +2409,7 @@
             "parent_category": "Audio",
             "sub_category": "Earphones",
             "price": "13.00",
-            "available": 87,
+            "available": 75,
             "image": "images/HPXBT957W.png"
         },
         {
@@ -2449,7 +2419,7 @@
             "parent_category": "Audio",
             "sub_category": "Earphones",
             "price": "12.00",
-            "available": 96,
+            "available": 90,
             "image": "images/HPXBT960B.png"
         },
         {
@@ -2469,7 +2439,7 @@
             "parent_category": "Audio",
             "sub_category": "Earphones",
             "price": "10.00",
-            "available": 100,
+            "available": 88,
             "image": "images/HPXBT969CR.png"
         },
         {
@@ -2489,7 +2459,7 @@
             "parent_category": "Audio",
             "sub_category": "Earphones",
             "price": "15.00",
-            "available": 24,
+            "available": 14,
             "image": "images/HPXBT999BK.png"
         },
         {
@@ -2499,7 +2469,7 @@
             "parent_category": "Audio",
             "sub_category": "Earphones",
             "price": "15.00",
-            "available": 78,
+            "available": 69,
             "image": "images/HPXBTA110.png"
         },
         {
@@ -2509,7 +2479,7 @@
             "parent_category": "Audio",
             "sub_category": "Earphones",
             "price": "20.00",
-            "available": 88,
+            "available": 79,
             "image": "images/HPXBTA200.png"
         },
         {
@@ -2519,7 +2489,7 @@
             "parent_category": "Audio",
             "sub_category": "Earphones",
             "price": "20.00",
-            "available": 39,
+            "available": 36,
             "image": "images/HPXBTA335.png"
         },
         {
@@ -2529,7 +2499,7 @@
             "parent_category": "Audio",
             "sub_category": "Earphones",
             "price": "5.00",
-            "available": 165,
+            "available": 153,
             "image": "images/HPXHD200-WHT.png"
         },
         {
@@ -2539,7 +2509,7 @@
             "parent_category": "Audio",
             "sub_category": "Earphones",
             "price": "5.00",
-            "available": 150,
+            "available": 138,
             "image": "images/HPXIC116.png"
         },
         {
@@ -2549,7 +2519,7 @@
             "parent_category": "Audio",
             "sub_category": "Earphones",
             "price": "6.00",
-            "available": 111,
+            "available": 105,
             "image": "images/HPXIC150Z.png"
         },
         {
@@ -2559,7 +2529,7 @@
             "parent_category": "Audio",
             "sub_category": "Earphones",
             "price": "5.00",
-            "available": 153,
+            "available": 141,
             "image": "images/HPXIC160.png"
         },
         {
@@ -2789,7 +2759,7 @@
             "parent_category": "Refurbished",
             "sub_category": "Fans",
             "price": "30.00",
-            "available": 174,
+            "available": 170,
             "image": "images/MSWMT24JR-RBO.png"
         },
         {
@@ -2799,7 +2769,7 @@
             "parent_category": "Refurbished",
             "sub_category": "Fans",
             "price": "24.00",
-            "available": 31,
+            "available": 27,
             "image": "images/MSWMT24MW-RBO.png"
         },
         {
@@ -2909,7 +2879,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Food Processors",
             "price": "25.00",
-            "available": 11,
+            "available": 9,
             "image": "images/HB-38BK.png"
         },
         {
@@ -2919,7 +2889,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Food Processors",
             "price": "25.00",
-            "available": 14,
+            "available": 12,
             "image": "images/HB-38W.png"
         },
         {
@@ -2949,7 +2919,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Grills",
             "price": "17.00",
-            "available": 32,
+            "available": 26,
             "image": "images/CE-CG839.png"
         },
         {
@@ -2989,7 +2959,7 @@
             "parent_category": "Personal Care",
             "sub_category": "Grooming",
             "price": "22.00",
-            "available": 182,
+            "available": 176,
             "image": "images/CBH1-4006-SIG.png"
         },
         {
@@ -2999,7 +2969,7 @@
             "parent_category": "Personal Care",
             "sub_category": "Grooming",
             "price": "10.00",
-            "available": 82,
+            "available": 80,
             "image": "images/CBR1-1002-BLY.png"
         },
         {
@@ -3049,7 +3019,7 @@
             "parent_category": "Personal Care",
             "sub_category": "Hair Styling",
             "price": "12.00",
-            "available": 88,
+            "available": 82,
             "image": "images/CPH1-9010-BOX.png"
         },
         {
@@ -3069,7 +3039,7 @@
             "parent_category": "Personal Care",
             "sub_category": "Hair Styling",
             "price": "12.00",
-            "available": 231,
+            "available": 225,
             "image": "images/CXH1-5000-BOX.png"
         },
         {
@@ -3129,7 +3099,7 @@
             "parent_category": "Audio",
             "sub_category": "Headphones",
             "price": "19.00",
-            "available": 53,
+            "available": 52,
             "image": "images/BTH825-B.png"
         },
         {
@@ -3169,7 +3139,7 @@
             "parent_category": "Audio",
             "sub_category": "Headphones",
             "price": "13.00",
-            "available": 13,
+            "available": 9,
             "image": "images/HP-E160BLK.png"
         },
         {
@@ -3179,7 +3149,7 @@
             "parent_category": "Audio",
             "sub_category": "Headphones",
             "price": "13.00",
-            "available": 17,
+            "available": 13,
             "image": "images/HP-E160SIL.png"
         },
         {
@@ -3239,7 +3209,7 @@
             "parent_category": "Audio",
             "sub_category": "Headphones",
             "price": "9.00",
-            "available": 139,
+            "available": 134,
             "image": "images/HPXBT105.png"
         },
         {
@@ -3249,7 +3219,7 @@
             "parent_category": "Audio",
             "sub_category": "Headphones",
             "price": "10.00",
-            "available": 200,
+            "available": 193,
             "image": "images/HPXBT180.png"
         },
         {
@@ -3259,7 +3229,7 @@
             "parent_category": "Audio",
             "sub_category": "Headphones",
             "price": "16.00",
-            "available": 73,
+            "available": 67,
             "image": "images/HPXBT301-BLWBT301.png"
         },
         {
@@ -3299,7 +3269,7 @@
             "parent_category": "Audio",
             "sub_category": "Headphones",
             "price": "19.00",
-            "available": 69,
+            "available": 67,
             "image": "images/HPXBTA1000CBK.png"
         },
         {
@@ -3379,7 +3349,7 @@
             "parent_category": "Audio",
             "sub_category": "Headphones",
             "price": "11.00",
-            "available": 104,
+            "available": 100,
             "image": "images/HPXBTWHEELS.png"
         },
         {
@@ -3409,7 +3379,7 @@
             "parent_category": "Audio",
             "sub_category": "Headphones",
             "price": "14.00",
-            "available": 68,
+            "available": 66,
             "image": "images/HPXGX275.png"
         },
         {
@@ -3469,7 +3439,7 @@
             "parent_category": "Audio",
             "sub_category": "Headphones",
             "price": "5.00",
-            "available": 242,
+            "available": 230,
             "image": "images/HPXHS261.png"
         },
         {
@@ -3489,7 +3459,7 @@
             "parent_category": "Audio",
             "sub_category": "Headphones",
             "price": "7.00",
-            "available": 21,
+            "available": 18,
             "image": "images/HPXICDLX.png"
         },
         {
@@ -3499,8 +3469,18 @@
             "parent_category": "Climate Control",
             "sub_category": "Heaters",
             "price": "42.00",
-            "available": 61,
+            "available": 47,
             "image": "images/5165.png"
+        },
+        {
+            "id": "BHF136193153ERB/ROA",
+            "name": "Pelonis 23\" Tower Heater RB",
+            "category": "Heaters",
+            "parent_category": "Refurbished",
+            "sub_category": "Heaters",
+            "price": "35.00",
+            "available": 121,
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
         },
         {
             "id": "DQ1709/XS",
@@ -3519,7 +3499,7 @@
             "parent_category": "Climate Control",
             "sub_category": "Heaters",
             "price": "28.00",
-            "available": 143,
+            "available": 138,
             "image": "images/H-3013.png"
         },
         {
@@ -3529,7 +3509,7 @@
             "parent_category": "Refurbished",
             "sub_category": "Heaters",
             "price": "30.00",
-            "available": 9,
+            "available": 6,
             "image": "images/MSH20Q3ABB-RBO.png"
         },
         {
@@ -3539,18 +3519,8 @@
             "parent_category": "Refurbished",
             "sub_category": "Heaters",
             "price": "30.00",
-            "available": 162,
+            "available": 269,
             "image": "images/MSH20Q3ABB-ROA.png"
-        },
-        {
-            "id": "MSH20Q3AWW/RBO",
-            "name": "Midea Radiant Quartz Space Heater RB - White",
-            "category": "Heaters",
-            "parent_category": "Refurbished",
-            "sub_category": "Heaters",
-            "price": "30.00",
-            "available": 6,
-            "image": "images/MSH20Q3AWW-RBO.png"
         },
         {
             "id": "MSH20Q3AWW/ROA",
@@ -3559,7 +3529,7 @@
             "parent_category": "Refurbished",
             "sub_category": "Heaters",
             "price": "30.00",
-            "available": 224,
+            "available": 219,
             "image": "images/MSH20Q3AWW-ROA.png"
         },
         {
@@ -3569,8 +3539,18 @@
             "parent_category": "Refurbished",
             "sub_category": "Heaters",
             "price": "35.00",
-            "available": 147,
+            "available": 136,
             "image": "images/MSHC23R6-RBO.png"
+        },
+        {
+            "id": "MSHC23R6/ROA",
+            "name": "Midea 23\" Tower Dual-Flex Heater w/ Remote, RB",
+            "category": "Heaters",
+            "parent_category": "Refurbished",
+            "sub_category": "Heaters",
+            "price": "35.00",
+            "available": 92,
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
         },
         {
             "id": "PSH20Q3AWW/RBO",
@@ -3599,7 +3579,7 @@
             "parent_category": "Refurbished",
             "sub_category": "Heaters",
             "price": "35.00",
-            "available": 65,
+            "available": 55,
             "image": "images/WSH0702ABB-RBO.png"
         },
         {
@@ -3609,7 +3589,7 @@
             "parent_category": "Refurbished",
             "sub_category": "Heaters",
             "price": "35.00",
-            "available": 8,
+            "available": 7,
             "image": "images/WSH0702ABB-ROA.png"
         },
         {
@@ -3619,7 +3599,7 @@
             "parent_category": "Refurbished",
             "sub_category": "Heaters",
             "price": "35.00",
-            "available": 24,
+            "available": 15,
             "image": "images/WSH0702AWW-RBO.png"
         },
         {
@@ -3629,7 +3609,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Heating & Cooking",
             "price": "28.00",
-            "available": 119,
+            "available": 114,
             "image": "images/25440PSC.png"
         },
         {
@@ -3649,7 +3629,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Heating & Cooking",
             "price": "50.00",
-            "available": 11,
+            "available": 7,
             "image": "images/DF-730S.png"
         },
         {
@@ -3729,7 +3709,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Heating & Cooking",
             "price": "25.00",
-            "available": 328,
+            "available": 322,
             "image": "images/SM-STV-2685.png"
         },
         {
@@ -3779,7 +3759,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Heating & Cooking",
             "price": "16.00",
-            "available": 48,
+            "available": 40,
             "image": "images/TS-244BK.png"
         },
         {
@@ -3789,7 +3769,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Heating & Cooking",
             "price": "17.00",
-            "available": 187,
+            "available": 179,
             "image": "images/TS-247BK.png"
         },
         {
@@ -3829,18 +3809,8 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Heating & Cooking",
             "price": "40.00",
-            "available": 16,
+            "available": 15,
             "image": "images/TS-643BK.png"
-        },
-        {
-            "id": "TS-651",
-            "name": "BRENTWOOD Panini Maker - SS",
-            "category": "Heating & Cooking",
-            "parent_category": "Small Kitchen Appliances",
-            "sub_category": "Heating & Cooking",
-            "price": "42.00",
-            "available": 6,
-            "image": "images/TS-651.png"
         },
         {
             "id": "TS-810",
@@ -3849,7 +3819,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Heating & Cooking",
             "price": "25.00",
-            "available": 20,
+            "available": 17,
             "image": "images/TS-810.png"
         },
         {
@@ -3859,7 +3829,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Heating & Cooking",
             "price": "35.00",
-            "available": 10,
+            "available": 6,
             "image": "images/TS-821.png"
         },
         {
@@ -3879,7 +3849,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Heating & Cooking",
             "price": "17.00",
-            "available": 82,
+            "available": 80,
             "image": "images/WGR1-1011-WHT.png"
         },
         {
@@ -3889,7 +3859,7 @@
             "parent_category": "Home & Office",
             "sub_category": "Irons",
             "price": "30.00",
-            "available": 112,
+            "available": 101,
             "image": "images/14289F.png"
         },
         {
@@ -3899,7 +3869,7 @@
             "parent_category": "Home & Office",
             "sub_category": "Irons",
             "price": "14.00",
-            "available": 174,
+            "available": 156,
             "image": "images/CE-IR941.png"
         },
         {
@@ -3909,7 +3879,7 @@
             "parent_category": "Home & Office",
             "sub_category": "Irons",
             "price": "15.00",
-            "available": 197,
+            "available": 171,
             "image": "images/MPI-51BK.png"
         },
         {
@@ -3959,7 +3929,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Juicers",
             "price": "13.00",
-            "available": 14,
+            "available": 12,
             "image": "images/J-15.png"
         },
         {
@@ -3969,7 +3939,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Juicers",
             "price": "25.00",
-            "available": 36,
+            "available": 32,
             "image": "images/J-26BK.png"
         },
         {
@@ -3983,23 +3953,13 @@
             "image": "images/J-28BK.png"
         },
         {
-            "id": "JC-452B",
-            "name": "BRENTWOOD 2 Speed Juice Extractor, Black",
-            "category": "Juicers",
-            "parent_category": "Small Kitchen Appliances",
-            "sub_category": "Juicers",
-            "price": "50.00",
-            "available": 6,
-            "image": "images/JC-452B.png"
-        },
-        {
             "id": "JC-452W",
             "name": "BRENTWOOD 2 Speed Juice Extractor, White",
             "category": "Juicers",
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Juicers",
             "price": "50.00",
-            "available": 35,
+            "available": 29,
             "image": "images/JC-452W.png"
         },
         {
@@ -4079,7 +4039,7 @@
             "parent_category": "Major Appliances",
             "sub_category": "Laundry",
             "price": "360.00",
-            "available": 69,
+            "available": 66,
             "image": "images/FW100-1388AS.png"
         },
         {
@@ -4089,7 +4049,7 @@
             "parent_category": "Major Appliances",
             "sub_category": "Laundry",
             "price": "275.00",
-            "available": 110,
+            "available": 104,
             "image": "images/FW35-1508.png"
         },
         {
@@ -4099,7 +4059,7 @@
             "parent_category": "Major Appliances",
             "sub_category": "Laundry",
             "price": "300.00",
-            "available": 117,
+            "available": 108,
             "image": "images/FW50-518A.png"
         },
         {
@@ -4109,7 +4069,7 @@
             "parent_category": "Major Appliances",
             "sub_category": "Laundry",
             "price": "330.00",
-            "available": 56,
+            "available": 49,
             "image": "images/FW70-1558L.png"
         },
         {
@@ -4119,7 +4079,7 @@
             "parent_category": "Major Appliances",
             "sub_category": "Laundry",
             "price": "350.00",
-            "available": 43,
+            "available": 40,
             "image": "images/GYJ60-88F1.png"
         },
         {
@@ -4159,7 +4119,7 @@
             "parent_category": "Personal Care",
             "sub_category": "Massagers",
             "price": "14.00",
-            "available": 91,
+            "available": 90,
             "image": "images/MG-1-BLK.png"
         },
         {
@@ -4169,7 +4129,7 @@
             "parent_category": "Personal Care",
             "sub_category": "Massagers",
             "price": "14.00",
-            "available": 81,
+            "available": 80,
             "image": "images/MG-1-BLU.png"
         },
         {
@@ -4179,7 +4139,7 @@
             "parent_category": "Personal Care",
             "sub_category": "Massagers",
             "price": "14.00",
-            "available": 15,
+            "available": 14,
             "image": "images/MG-1-RED.png"
         },
         {
@@ -4269,7 +4229,7 @@
             "parent_category": "Audio",
             "sub_category": "Microphones",
             "price": "27.00",
-            "available": 42,
+            "available": 40,
             "image": "images/MCX11B.png"
         },
         {
@@ -4319,7 +4279,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Microwaves",
             "price": "60.00",
-            "available": 148,
+            "available": 137,
             "image": "images/B20PXP78-A70B.png"
         },
         {
@@ -4329,7 +4289,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Microwaves",
             "price": "60.00",
-            "available": 173,
+            "available": 158,
             "image": "images/B20PXP78-A70W.png"
         },
         {
@@ -4339,7 +4299,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Microwaves",
             "price": "95.00",
-            "available": 20,
+            "available": 14,
             "image": "images/MT09V1B.png"
         },
         {
@@ -4349,7 +4309,7 @@
             "parent_category": "Refurbished",
             "sub_category": "Microwaves",
             "price": "100.00",
-            "available": 7,
+            "available": 6,
             "image": "images/NN-SC64MBC-RB.png"
         },
         {
@@ -4359,7 +4319,7 @@
             "parent_category": "Refurbished",
             "sub_category": "Microwaves",
             "price": "100.00",
-            "available": 67,
+            "available": 66,
             "image": "images/NN-SC64MBC-RBO.png"
         },
         {
@@ -4389,7 +4349,7 @@
             "parent_category": "Refurbished",
             "sub_category": "Microwaves",
             "price": "100.00",
-            "available": 7,
+            "available": 6,
             "image": "images/NNSU64LBC-RBO.png"
         },
         {
@@ -4409,7 +4369,7 @@
             "parent_category": "Electronics",
             "sub_category": "Multimedia Players",
             "price": "22.00",
-            "available": 16,
+            "available": 13,
             "image": "images/MP-100.png"
         },
         {
@@ -4429,7 +4389,7 @@
             "parent_category": "Electronics",
             "sub_category": "Multimedia Players",
             "price": "62.00",
-            "available": 34,
+            "available": 33,
             "image": "images/PD-107-BLK.png"
         },
         {
@@ -4473,23 +4433,13 @@
             "image": "images/VP-109-BLK.png"
         },
         {
-            "id": "BT-10BL",
-            "name": "QFX Portable Rechargeable BT Bazooka Party Speaker, Blue",
-            "category": "Party Speakers",
-            "parent_category": "Audio",
-            "sub_category": "Party Speakers",
-            "price": "13.00",
-            "available": 7,
-            "image": "images/BT-10BL.png"
-        },
-        {
             "id": "BT-30",
             "name": "QFX Dual 3\u201d Portable Rechargeable BT Party Speaker with LED Party Lights",
             "category": "Party Speakers",
             "parent_category": "Audio",
             "sub_category": "Party Speakers",
             "price": "12.00",
-            "available": 87,
+            "available": 84,
             "image": "images/BT-30.png"
         },
         {
@@ -4499,7 +4449,7 @@
             "parent_category": "Audio",
             "sub_category": "Party Speakers",
             "price": "160.00",
-            "available": 24,
+            "available": 22,
             "image": "images/LMS-210.png"
         },
         {
@@ -4529,7 +4479,7 @@
             "parent_category": "Audio",
             "sub_category": "Party Speakers",
             "price": "52.00",
-            "available": 117,
+            "available": 112,
             "image": "images/PBX-1206SM.png"
         },
         {
@@ -4539,7 +4489,7 @@
             "parent_category": "Audio",
             "sub_category": "Party Speakers",
             "price": "60.00",
-            "available": 10,
+            "available": 9,
             "image": "images/PBX-831.png"
         },
         {
@@ -4589,7 +4539,7 @@
             "parent_category": "Personal Care",
             "sub_category": "Personal Care",
             "price": "8.00",
-            "available": 190,
+            "available": 178,
             "image": "images/NV-06797.png"
         },
         {
@@ -4613,23 +4563,13 @@
             "image": "images/VRD928982395.png"
         },
         {
-            "id": "CS5119",
-            "name": "VTech DECT 6.0 Cordless Phone W/Call Wait",
-            "category": "Phones",
-            "parent_category": "Electronics",
-            "sub_category": "Phones",
-            "price": "25.00",
-            "available": 11,
-            "image": "images/CS5119.png"
-        },
-        {
             "id": "CS5129",
             "name": "VTech DECT 6.0 Cordless Phone",
             "category": "Phones",
             "parent_category": "Electronics",
             "sub_category": "Phones",
             "price": "40.00",
-            "available": 80,
+            "available": 76,
             "image": "images/CS5129.png"
         },
         {
@@ -4879,7 +4819,7 @@
             "parent_category": "Audio",
             "sub_category": "Radios",
             "price": "17.00",
-            "available": 77,
+            "available": 65,
             "image": "images/MPX-420.png"
         },
         {
@@ -4889,7 +4829,7 @@
             "parent_category": "Audio",
             "sub_category": "Radios",
             "price": "35.00",
-            "available": 65,
+            "available": 56,
             "image": "images/MPX-8080.png"
         },
         {
@@ -4899,7 +4839,7 @@
             "parent_category": "Audio",
             "sub_category": "Radios",
             "price": "28.00",
-            "available": 53,
+            "available": 49,
             "image": "images/R-334BT-BLK.png"
         },
         {
@@ -4909,7 +4849,7 @@
             "parent_category": "Audio",
             "sub_category": "Radios",
             "price": "28.00",
-            "available": 16,
+            "available": 12,
             "image": "images/R-334BT-BLU.png"
         },
         {
@@ -4919,7 +4859,7 @@
             "parent_category": "Audio",
             "sub_category": "Radios",
             "price": "28.00",
-            "available": 12,
+            "available": 8,
             "image": "images/R-334BT-RED.png"
         },
         {
@@ -4969,7 +4909,7 @@
             "parent_category": "Electronics",
             "sub_category": "Remotes",
             "price": "4.00",
-            "available": 331,
+            "available": 325,
             "image": "images/RCR504BE.png"
         },
         {
@@ -4979,7 +4919,7 @@
             "parent_category": "Electronics",
             "sub_category": "Remotes",
             "price": "6.00",
-            "available": 71,
+            "available": 65,
             "image": "images/REM-11.png"
         },
         {
@@ -4989,7 +4929,7 @@
             "parent_category": "Electronics",
             "sub_category": "Remotes",
             "price": "5.00",
-            "available": 108,
+            "available": 96,
             "image": "images/REM-13-BLK.png"
         },
         {
@@ -5009,7 +4949,7 @@
             "parent_category": "Electronics",
             "sub_category": "Remotes",
             "price": "3.50",
-            "available": 194,
+            "available": 188,
             "image": "images/REM-6.png"
         },
         {
@@ -5039,7 +4979,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Rice Cookers",
             "price": "22.00",
-            "available": 36,
+            "available": 32,
             "image": "images/CE23201.png"
         },
         {
@@ -5049,7 +4989,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Rice Cookers",
             "price": "26.00",
-            "available": 18,
+            "available": 12,
             "image": "images/CE23219.png"
         },
         {
@@ -5059,7 +4999,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Rice Cookers",
             "price": "26.00",
-            "available": 25,
+            "available": 24,
             "image": "images/IM-4110CR.png"
         },
         {
@@ -5129,7 +5069,7 @@
             "parent_category": "Personal Care",
             "sub_category": "Shavers",
             "price": "7.50",
-            "available": 162,
+            "available": 156,
             "image": "images/CXE1-1008-WM1.png"
         },
         {
@@ -5159,7 +5099,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Skillets",
             "price": "35.00",
-            "available": 21,
+            "available": 17,
             "image": "images/SK-65.png"
         },
         {
@@ -5169,7 +5109,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Slow Cookers",
             "price": "23.00",
-            "available": 26,
+            "available": 18,
             "image": "images/SC-130S.png"
         },
         {
@@ -5179,7 +5119,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Slow Cookers",
             "price": "48.00",
-            "available": 28,
+            "available": 26,
             "image": "images/SM-SC-900.png"
         },
         {
@@ -5199,7 +5139,7 @@
             "parent_category": "Audio",
             "sub_category": "Soundbars",
             "price": "28.00",
-            "available": 82,
+            "available": 81,
             "image": "images/FSB250K.png"
         },
         {
@@ -5309,7 +5249,7 @@
             "parent_category": "Home & Office",
             "sub_category": "TV Wall Mounts",
             "price": "40.00",
-            "available": 65,
+            "available": 60,
             "image": "images/BKS-720-891.png"
         },
         {
@@ -5339,7 +5279,7 @@
             "parent_category": "Home & Office",
             "sub_category": "TV Wall Mounts",
             "price": "16.00",
-            "available": 40,
+            "available": 27,
             "image": "images/RM-918-8108.png"
         },
         {
@@ -5349,7 +5289,7 @@
             "parent_category": "Home & Office",
             "sub_category": "TV Wall Mounts",
             "price": "7.50",
-            "available": 70,
+            "available": 58,
             "image": "images/SM-513-904.png"
         },
         {
@@ -5359,7 +5299,7 @@
             "parent_category": "Home & Office",
             "sub_category": "TV Wall Mounts",
             "price": "15.00",
-            "available": 312,
+            "available": 275,
             "image": "images/SM-513-972.png"
         },
         {
@@ -5369,7 +5309,7 @@
             "parent_category": "Home & Office",
             "sub_category": "TV Wall Mounts",
             "price": "12.00",
-            "available": 69,
+            "available": 56,
             "image": "images/SM-720-3026.png"
         },
         {
@@ -5379,18 +5319,8 @@
             "parent_category": "Home & Office",
             "sub_category": "TV Wall Mounts",
             "price": "20.00",
-            "available": 80,
+            "available": 76,
             "image": "images/SM-720-8318A.png"
-        },
-        {
-            "id": "SM-720-8532",
-            "name": "Emerald Full Motion Wall Mount 26-70\" TV's",
-            "category": "TV Wall Mounts",
-            "parent_category": "Home & Office",
-            "sub_category": "TV Wall Mounts",
-            "price": "28.00",
-            "available": 7,
-            "image": "images/SM-720-8532.png"
         },
         {
             "id": "SM-720-8550",
@@ -5399,7 +5329,7 @@
             "parent_category": "Home & Office",
             "sub_category": "TV Wall Mounts",
             "price": "32.00",
-            "available": 99,
+            "available": 96,
             "image": "images/SM-720-8550.png"
         },
         {
@@ -5419,7 +5349,7 @@
             "parent_category": "Home & Office",
             "sub_category": "TV Wall Mounts",
             "price": "12.00",
-            "available": 185,
+            "available": 169,
             "image": "images/SM-720-9129.png"
         },
         {
@@ -5429,7 +5359,7 @@
             "parent_category": "Home & Office",
             "sub_category": "TV Wall Mounts",
             "price": "8.00",
-            "available": 175,
+            "available": 165,
             "image": "images/SM-918-3016.png"
         },
         {
@@ -5479,7 +5409,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Toaster Ovens",
             "price": "65.00",
-            "available": 21,
+            "available": 16,
             "image": "images/WTO1-1001-BLK.png"
         },
         {
@@ -5529,7 +5459,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Toasters",
             "price": "26.00",
-            "available": 22,
+            "available": 15,
             "image": "images/TS-284.png"
         },
         {
@@ -5549,7 +5479,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Toasters",
             "price": "14.00",
-            "available": 52,
+            "available": 46,
             "image": "images/WTO1-1022-BLK.png"
         },
         {
@@ -5559,7 +5489,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Toasters",
             "price": "14.00",
-            "available": 88,
+            "available": 82,
             "image": "images/WTO1-1022-WHT.png"
         },
         {
@@ -5579,7 +5509,7 @@
             "parent_category": "Personal Care",
             "sub_category": "Trimmers",
             "price": "20.00",
-            "available": 109,
+            "available": 103,
             "image": "images/CBK1-6001-TIN.png"
         },
         {
@@ -5589,7 +5519,7 @@
             "parent_category": "Personal Care",
             "sub_category": "Trimmers",
             "price": "5.50",
-            "available": 148,
+            "available": 142,
             "image": "images/CXT1-3500-WM1.png"
         },
         {
@@ -5599,7 +5529,7 @@
             "parent_category": "Personal Care",
             "sub_category": "Trimmers",
             "price": "15.00",
-            "available": 510,
+            "available": 503,
             "image": "images/HC244NGB.png"
         },
         {
@@ -5781,16 +5711,6 @@
             "price": "451.00",
             "available": 12,
             "image": "images/MAW14S1YWT-ROA.png"
-        },
-        {
-            "id": "RMW12SQW-B/X",
-            "name": "Midea 12,000 BTU Smart Inverter U-Shaped Window Air Conditioner, 35% Energy Savings, Extreme Quiet",
-            "category": "Window AC",
-            "parent_category": "Climate Control",
-            "sub_category": "Window AC",
-            "price": "300.00",
-            "available": 24,
-            "image": "images/RMW12SQW-B-X.png"
         },
         {
             "id": "VAW06R1AWT/ROA",
