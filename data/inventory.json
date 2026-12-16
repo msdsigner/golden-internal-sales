@@ -1,5 +1,5 @@
 {
-    "last_updated": "December 16, 2026 - 11:45 AM EST",
+    "last_updated": "December 16, 2026 - 1:12 PM EST",
     "publish_pricing": true,
     "items": [
         {
@@ -1059,18 +1059,8 @@
             "parent_category": "Audio",
             "sub_category": "Bluetooth Speakers",
             "price": "403.00",
-            "available": 7,
+            "available": 6,
             "image": "images/E-1500.png"
-        },
-        {
-            "id": "E-B5",
-            "name": "QFX PRO HIGH POWER PARTY PA SPEAKER DUAL 15\"",
-            "category": "Bluetooth Speakers",
-            "parent_category": "Audio",
-            "sub_category": "Bluetooth Speakers",
-            "price": "320.00",
-            "available": 1,
-            "image": "images/E-B5.png"
         },
         {
             "id": "E-B9",
@@ -1079,7 +1069,7 @@
             "parent_category": "Audio",
             "sub_category": "Bluetooth Speakers",
             "price": "65.00",
-            "available": 38,
+            "available": 37,
             "image": "images/E-B9.png"
         },
         {
@@ -2229,7 +2219,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Coffee & Tea",
             "price": "32.00",
-            "available": 25,
+            "available": 19,
             "image": "images/CE-CM389.png"
         },
         {
@@ -2359,7 +2349,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Coffee & Tea",
             "price": "20.00",
-            "available": 195,
+            "available": 183,
             "image": "images/SM-KET-1377-B.png"
         },
         {
@@ -2479,7 +2469,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Coffee & Tea",
             "price": "24.00",
-            "available": 49,
+            "available": 46,
             "image": "images/TS-215BK.png"
         },
         {
@@ -2489,7 +2479,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Coffee & Tea",
             "price": "24.00",
-            "available": 68,
+            "available": 65,
             "image": "images/TS-215W.png"
         },
         {
@@ -2519,7 +2509,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Coffee & Tea",
             "price": "38.00",
-            "available": 17,
+            "available": 11,
             "image": "images/TS-222BK.png"
         },
         {
@@ -2539,7 +2529,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Coffee & Tea",
             "price": "18.00",
-            "available": 295,
+            "available": 271,
             "image": "images/WCF1-1007-BLK.png"
         },
         {
@@ -3469,7 +3459,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Grills",
             "price": "17.00",
-            "available": 26,
+            "available": 2,
             "image": "images/CE-CG839.png"
         },
         {
@@ -4179,7 +4169,7 @@
             "parent_category": "Climate Control",
             "sub_category": "Heaters",
             "price": "28.00",
-            "available": 138,
+            "available": 108,
             "image": "images/H-3013.png"
         },
         {
@@ -4209,7 +4199,7 @@
             "parent_category": "Refurbished",
             "sub_category": "Heaters",
             "price": "30.00",
-            "available": 269,
+            "available": 233,
             "image": "images/MSH20Q3ABB-ROA.png"
         },
         {
@@ -4239,7 +4229,7 @@
             "parent_category": "Refurbished",
             "sub_category": "Heaters",
             "price": "21.00",
-            "available": 145,
+            "available": 97,
             "image": "images/MSH23FT3DSBV-ROA.png"
         },
         {
@@ -4449,7 +4439,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Heating & Cooking",
             "price": "28.00",
-            "available": 114,
+            "available": 108,
             "image": "images/25440PSC.png"
         },
         {
@@ -4489,7 +4479,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Heating & Cooking",
             "price": "50.00",
-            "available": 9,
+            "available": 5,
             "image": "images/DF-730S.png"
         },
         {
@@ -4549,7 +4539,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Heating & Cooking",
             "price": "10.00",
-            "available": 212,
+            "available": 200,
             "image": "images/SM-STV-2601.png"
         },
         {
@@ -4629,7 +4619,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Heating & Cooking",
             "price": "16.00",
-            "available": 34,
+            "available": 24,
             "image": "images/TS-241BK.png"
         },
         {
@@ -4649,7 +4639,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Heating & Cooking",
             "price": "17.00",
-            "available": 175,
+            "available": 165,
             "image": "images/TS-247BK.png"
         },
         {
@@ -4739,7 +4729,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Heating & Cooking",
             "price": "17.00",
-            "available": 46,
+            "available": 40,
             "image": "images/WGR1-1011-BLK.png"
         },
         {
@@ -5259,7 +5249,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Microwaves",
             "price": "60.00",
-            "available": 130,
+            "available": 118,
             "image": "images/B20PXP78-A70B.png"
         },
         {
@@ -5269,7 +5259,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Microwaves",
             "price": "60.00",
-            "available": 153,
+            "available": 141,
             "image": "images/B20PXP78-A70W.png"
         },
         {
@@ -5299,7 +5289,7 @@
             "parent_category": "Refurbished",
             "sub_category": "Microwaves",
             "price": "100.00",
-            "available": 66,
+            "available": 56,
             "image": "images/NN-SC64MBC-RBO.png"
         },
         {
@@ -5379,7 +5369,7 @@
             "parent_category": "Refurbished",
             "sub_category": "Microwaves",
             "price": "100.00",
-            "available": 19,
+            "available": 9,
             "image": "images/NNSU65NWC-RBO.png"
         },
         {
@@ -5859,7 +5849,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Pressure Cookers",
             "price": "35.00",
-            "available": 123,
+            "available": 99,
             "image": "images/1945.png"
         },
         {
@@ -5869,7 +5859,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Pressure Cookers",
             "price": "40.00",
-            "available": 73,
+            "available": 53,
             "image": "images/1947.png"
         },
         {
@@ -6709,7 +6699,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Toaster Ovens",
             "price": "65.00",
-            "available": 8,
+            "available": 4,
             "image": "images/WTO1-1001-BLK.png"
         },
         {
@@ -6779,7 +6769,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Toasters",
             "price": "14.00",
-            "available": 42,
+            "available": 36,
             "image": "images/WTO1-1022-BLK.png"
         },
         {
@@ -6789,7 +6779,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Toasters",
             "price": "14.00",
-            "available": 72,
+            "available": 68,
             "image": "images/WTO1-1022-WHT.png"
         },
         {
