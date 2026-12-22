@@ -1,5 +1,5 @@
 {
-    "last_updated": "December 22, 2026 - 12:12 PM EST",
+    "last_updated": "December 22, 2026 - 1:12 PM EST",
     "publish_pricing": true,
     "items": [
         {
@@ -6619,8 +6619,18 @@
             "parent_category": "Major Appliances",
             "sub_category": "Refrigerators",
             "price": "200.00",
-            "available": 7,
+            "available": 15,
             "image": "images/HRC033AWE.png"
+        },
+        {
+            "id": "HRT031AVE",
+            "name": "Hisense 3.1 Cu. Ft. Double Door Compact Refrigerator",
+            "category": "Major Appliances",
+            "parent_category": "Major Appliances",
+            "sub_category": "Refrigerators",
+            "price": "200.00",
+            "available": 4,
+            "image": "images/HRT031AVE.png"
         },
         {
             "id": "32934",
