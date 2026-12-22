@@ -1,5 +1,5 @@
 {
-    "last_updated": "December 22, 2026 - 1:12 PM EST",
+    "last_updated": "December 22, 2026 - 6:46 PM EST",
     "publish_pricing": true,
     "items": [
         {
@@ -29,7 +29,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Air Fryers",
             "price": "100.00",
-            "available": 17,
+            "available": 15,
             "image": "images/AF-2400SI.png"
         },
         {
@@ -49,7 +49,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Air Fryers",
             "price": "50.00",
-            "available": 119,
+            "available": 112,
             "image": "images/AF-454BK.png"
         },
         {
@@ -59,7 +59,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Air Fryers",
             "price": "72.00",
-            "available": 91,
+            "available": 85,
             "image": "images/AF-800DBK.png"
         },
         {
@@ -99,7 +99,7 @@
             "parent_category": "Home & Office",
             "sub_category": "Alarm Clocks",
             "price": "24.00",
-            "available": 59,
+            "available": 55,
             "image": "images/HPXSPBT14.png"
         },
         {
@@ -129,7 +129,7 @@
             "parent_category": "Electronics",
             "sub_category": "Antennas",
             "price": "12.00",
-            "available": 315,
+            "available": 311,
             "image": "images/ANT-101.png"
         },
         {
@@ -159,7 +159,7 @@
             "parent_category": "Electronics",
             "sub_category": "Antennas",
             "price": "15.00",
-            "available": 65,
+            "available": 61,
             "image": "images/ANT1080E.png"
         },
         {
@@ -329,7 +329,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Blenders & Mixers",
             "price": "7.00",
-            "available": 149,
+            "available": 143,
             "image": "images/GA-103S.png"
         },
         {
@@ -379,7 +379,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Blenders & Mixers",
             "price": "15.00",
-            "available": 23,
+            "available": 17,
             "image": "images/HM-48R.png"
         },
         {
@@ -499,7 +499,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Blenders & Mixers",
             "price": "19.00",
-            "available": 36,
+            "available": 32,
             "image": "images/KA-5022G.png"
         },
         {
@@ -609,7 +609,7 @@
             "parent_category": "Audio",
             "sub_category": "Bluetooth Speakers",
             "price": "8.00",
-            "available": 74,
+            "available": 64,
             "image": "images/250BX210K.png"
         },
         {
@@ -949,7 +949,7 @@
             "parent_category": "Audio",
             "sub_category": "Bluetooth Speakers",
             "price": "14.00",
-            "available": 50,
+            "available": 45,
             "image": "images/BT-37-VAL.png"
         },
         {
@@ -999,7 +999,7 @@
             "parent_category": "Audio",
             "sub_category": "Bluetooth Speakers",
             "price": "28.00",
-            "available": 36,
+            "available": 32,
             "image": "images/BT-70.png"
         },
         {
@@ -1019,7 +1019,7 @@
             "parent_category": "Audio",
             "sub_category": "Bluetooth Speakers",
             "price": "10.00",
-            "available": 100,
+            "available": 90,
             "image": "images/BT-94-BLK.png"
         },
         {
@@ -1199,7 +1199,7 @@
             "parent_category": "Audio",
             "sub_category": "Bluetooth Speakers",
             "price": "403.00",
-            "available": 17,
+            "available": 13,
             "image": "images/E-1500.png"
         },
         {
@@ -1569,7 +1569,7 @@
             "parent_category": "Audio",
             "sub_category": "Bluetooth Speakers",
             "price": "115.00",
-            "available": 10,
+            "available": 8,
             "image": "images/PBX-265.png"
         },
         {
@@ -1579,7 +1579,7 @@
             "parent_category": "Audio",
             "sub_category": "Bluetooth Speakers",
             "price": "90.00",
-            "available": 12,
+            "available": 10,
             "image": "images/PBX-267.png"
         },
         {
@@ -1619,7 +1619,7 @@
             "parent_category": "Audio",
             "sub_category": "Bluetooth Speakers",
             "price": "90.00",
-            "available": 12,
+            "available": 10,
             "image": "images/PBX-66.png"
         },
         {
@@ -1789,7 +1789,7 @@
             "parent_category": "Audio",
             "sub_category": "Bluetooth Speakers",
             "price": "155.00",
-            "available": 4,
+            "available": 2,
             "image": "images/SP-1500RBT.png"
         },
         {
@@ -1829,7 +1829,7 @@
             "parent_category": "Audio",
             "sub_category": "Bluetooth Speakers",
             "price": "160.00",
-            "available": 16,
+            "available": 14,
             "image": "images/SP-3115RBT.png"
         },
         {
@@ -2069,7 +2069,7 @@
             "parent_category": "Audio",
             "sub_category": "Boombox",
             "price": "45.00",
-            "available": 9,
+            "available": 7,
             "image": "images/J-230BT-BLU.png"
         },
         {
@@ -2079,7 +2079,7 @@
             "parent_category": "Audio",
             "sub_category": "Boombox",
             "price": "45.00",
-            "available": 3,
+            "available": 1,
             "image": "images/J-230BT-RED.png"
         },
         {
@@ -2259,7 +2259,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Can Openers",
             "price": "18.00",
-            "available": 186,
+            "available": 180,
             "image": "images/J-30W.png"
         },
         {
@@ -2639,7 +2639,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Coffee & Tea",
             "price": "21.00",
-            "available": 36,
+            "available": 30,
             "image": "images/TS-213W.png"
         },
         {
@@ -2659,7 +2659,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Coffee & Tea",
             "price": "24.00",
-            "available": 64,
+            "available": 58,
             "image": "images/TS-215W.png"
         },
         {
@@ -2749,7 +2749,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Cookware",
             "price": "45.00",
-            "available": 55,
+            "available": 53,
             "image": "images/889.png"
         },
         {
@@ -2779,7 +2779,7 @@
             "parent_category": "Electronics",
             "sub_category": "DVD Players",
             "price": "30.00",
-            "available": 44,
+            "available": 40,
             "image": "images/DVD350H.png"
         },
         {
@@ -3759,7 +3759,7 @@
             "parent_category": "Personal Care",
             "sub_category": "Grooming",
             "price": "10.00",
-            "available": 59,
+            "available": 41,
             "image": "images/CBR1-1002-BLY.png"
         },
         {
@@ -3769,7 +3769,7 @@
             "parent_category": "Personal Care",
             "sub_category": "Grooming",
             "price": "27.00",
-            "available": 47,
+            "available": 41,
             "image": "images/CBR1-1003-SIG.png"
         },
         {
@@ -3813,23 +3813,13 @@
             "image": "images/CXT1-3500-HYP.png"
         },
         {
-            "id": "CXT1-6002-HYP",
-            "name": "Xtreme Cutting Edge Rechargeable Hypoallergenic T-Blade Zero Gapped Trimmer",
-            "category": "Grooming",
-            "parent_category": "Personal Care",
-            "sub_category": "Grooming",
-            "price": "12.00",
-            "available": 2,
-            "image": "images/CXT1-6002-HYP.png"
-        },
-        {
             "id": "NV-09586",
             "name": "PRESCOTT & TAYLOR Professional Rechargeable Hair Trimmer",
             "category": "Grooming",
             "parent_category": "Personal Care",
             "sub_category": "Grooming",
             "price": "9.00",
-            "available": 830,
+            "available": 810,
             "image": "images/NV-09586.png"
         },
         {
@@ -3859,7 +3849,7 @@
             "parent_category": "Personal Care",
             "sub_category": "Hair Styling",
             "price": "12.00",
-            "available": 221,
+            "available": 215,
             "image": "images/CXH1-5000-BOX.png"
         },
         {
@@ -3953,16 +3943,6 @@
             "image": "images/FBHP546R.png"
         },
         {
-            "id": "HP-20-BLK",
-            "name": "QFX BT Wireless & Wired On-Ear Stereo Headphones, Black",
-            "category": "Headphones",
-            "parent_category": "Audio",
-            "sub_category": "Headphones",
-            "price": "16.00",
-            "available": 30,
-            "image": "images/HP-20-BLK.png"
-        },
-        {
             "id": "HP-E160BLK",
             "name": "QFX Rechargeable BT Headphones with SD Music Player + FM Radio, Black",
             "category": "Headphones",
@@ -3989,7 +3969,7 @@
             "parent_category": "Audio",
             "sub_category": "Headphones",
             "price": "8.00",
-            "available": 150,
+            "available": 140,
             "image": "images/HP-E190-BLK.png"
         },
         {
@@ -3999,7 +3979,7 @@
             "parent_category": "Audio",
             "sub_category": "Headphones",
             "price": "14.00",
-            "available": 40,
+            "available": 34,
             "image": "images/HP-E310-BLK.png"
         },
         {
@@ -4009,7 +3989,7 @@
             "parent_category": "Audio",
             "sub_category": "Headphones",
             "price": "14.00",
-            "available": 40,
+            "available": 34,
             "image": "images/HP-E310-IVY.png"
         },
         {
@@ -4019,7 +3999,7 @@
             "parent_category": "Audio",
             "sub_category": "Headphones",
             "price": "14.00",
-            "available": 30,
+            "available": 24,
             "image": "images/HP-E310-PNK.png"
         },
         {
@@ -4359,7 +4339,7 @@
             "parent_category": "Climate Control",
             "sub_category": "Heaters",
             "price": "42.00",
-            "available": 43,
+            "available": 9,
             "image": "images/5165.png"
         },
         {
@@ -4449,7 +4429,7 @@
             "parent_category": "Climate Control",
             "sub_category": "Heaters",
             "price": "28.00",
-            "available": 102,
+            "available": 99,
             "image": "images/H-3013.png"
         },
         {
@@ -4499,7 +4479,7 @@
             "parent_category": "Refurbished",
             "sub_category": "Heaters",
             "price": "30.00",
-            "available": 230,
+            "available": 228,
             "image": "images/MSH20Q3ABB-ROA.png"
         },
         {
@@ -4730,7 +4710,7 @@
             "sub_category": "Heaters",
             "price": "15.00",
             "available": 83,
-            "image": "images/WSH10C2ABB-ROA.png"
+            "image": "images/WSH10C2ABB-RBO.png"
         },
         {
             "id": "WSH10C2ABB/ROA",
@@ -4750,7 +4730,7 @@
             "sub_category": "Heaters",
             "price": "15.00",
             "available": 77,
-            "image": "images/WSH10C2AWW-ROA.png"
+            "image": "images/WSH10C2AWW-RBO.png"
         },
         {
             "id": "WSH10C2AWW/ROA",
@@ -4789,7 +4769,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Heating & Cooking",
             "price": "28.00",
-            "available": 96,
+            "available": 92,
             "image": "images/25440PSC.png"
         },
         {
@@ -4829,7 +4809,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Heating & Cooking",
             "price": "50.00",
-            "available": 69,
+            "available": 67,
             "image": "images/DF-730S.png"
         },
         {
@@ -4979,7 +4959,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Heating & Cooking",
             "price": "16.00",
-            "available": 24,
+            "available": 20,
             "image": "images/TS-244BK.png"
         },
         {
@@ -4989,7 +4969,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Heating & Cooking",
             "price": "17.00",
-            "available": 165,
+            "available": 161,
             "image": "images/TS-247BK.png"
         },
         {
@@ -5009,7 +4989,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Heating & Cooking",
             "price": "25.00",
-            "available": 24,
+            "available": 22,
             "image": "images/TS-361BK.png"
         },
         {
@@ -5029,7 +5009,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Heating & Cooking",
             "price": "36.00",
-            "available": 34,
+            "available": 32,
             "image": "images/TS-372.png"
         },
         {
@@ -5059,7 +5039,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Heating & Cooking",
             "price": "40.00",
-            "available": 13,
+            "available": 11,
             "image": "images/TS-643BK.png"
         },
         {
@@ -5083,16 +5063,6 @@
             "image": "images/TS-810.png"
         },
         {
-            "id": "TS-821",
-            "name": "BRENTWOOD Non-Stick Electric Griddle w/ Drip Tray, Adjustable Temperature, & Cool Touch Handles, Black",
-            "category": "Heating & Cooking",
-            "parent_category": "Small Kitchen Appliances",
-            "sub_category": "Heating & Cooking",
-            "price": "35.00",
-            "available": 2,
-            "image": "images/TS-821.png"
-        },
-        {
             "id": "WGR1-1011-BLK",
             "name": "AIWA Sandwich Maker - Press & Slice, Black",
             "category": "Heating & Cooking",
@@ -5109,7 +5079,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Heating & Cooking",
             "price": "17.00",
-            "available": 68,
+            "available": 64,
             "image": "images/WGR1-1011-WHT.png"
         },
         {
@@ -5139,7 +5109,7 @@
             "parent_category": "Home & Office",
             "sub_category": "Irons",
             "price": "16.00",
-            "available": 150,
+            "available": 146,
             "image": "images/GS2W.png"
         },
         {
@@ -5169,7 +5139,7 @@
             "parent_category": "Home & Office",
             "sub_category": "Irons",
             "price": "29.00",
-            "available": 144,
+            "available": 138,
             "image": "images/MPI-42BK.png"
         },
         {
@@ -5329,7 +5299,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Juicers",
             "price": "50.00",
-            "available": 29,
+            "available": 26,
             "image": "images/JC-452W.png"
         },
         {
@@ -5339,7 +5309,7 @@
             "parent_category": "Refurbished",
             "sub_category": "Juicers",
             "price": "52.00",
-            "available": 75,
+            "available": 71,
             "image": "images/R67870-RBO.png"
         },
         {
@@ -5369,7 +5339,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Knife Sharpeners",
             "price": "22.00",
-            "available": 29,
+            "available": 25,
             "image": "images/TS-1002.png"
         },
         {
@@ -5449,7 +5419,7 @@
             "parent_category": "Major Appliances",
             "sub_category": "Laundry",
             "price": "330.00",
-            "available": 47,
+            "available": 48,
             "image": "images/FW70-1558L.png"
         },
         {
@@ -5719,7 +5689,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Microwaves",
             "price": "60.00",
-            "available": 92,
+            "available": 91,
             "image": "images/B20PXP78-A70B.png"
         },
         {
@@ -5729,7 +5699,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Microwaves",
             "price": "60.00",
-            "available": 121,
+            "available": 110,
             "image": "images/B20PXP78-A70W.png"
         },
         {
@@ -5909,7 +5879,7 @@
             "parent_category": "Electronics",
             "sub_category": "Multimedia Players",
             "price": "27.00",
-            "available": 13,
+            "available": 8,
             "image": "images/VP-109-BLK.png"
         },
         {
@@ -6143,6 +6113,16 @@
             "image": "images/MAP05S1AWT.png"
         },
         {
+            "id": "PX0611CWRU/RB/NR",
+            "name": "Toshiba 6,000 BTU (10,000 BTU ASHRAE) 115-VOLT Smart Portable AC, White, RB, No Remote",
+            "category": "Portable AC",
+            "parent_category": "Climate Control",
+            "sub_category": "Portable AC",
+            "price": "270.00",
+            "available": 48,
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
             "id": "PX0611CWRU/ROA",
             "name": "Toshiba 6,000 BTU (10,000 BTU ASHRAE) 115-VOLT Smart Portable AC, White, RB",
             "category": "Portable AC",
@@ -6151,6 +6131,16 @@
             "price": "270.00",
             "available": 230,
             "image": "images/PX0611CWRU-ROA.png"
+        },
+        {
+            "id": "PX0611CWRU/ROA/NR",
+            "name": "Toshiba 6,000 BTU (10,000 BTU ASHRAE) 115-VOLT Smart Portable AC, White, RB, No Remote",
+            "category": "Portable AC",
+            "parent_category": "Climate Control",
+            "sub_category": "Portable AC",
+            "price": "270.00",
+            "available": 17,
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
         },
         {
             "id": "PX0612CWRU/ROA",
@@ -6163,6 +6153,16 @@
             "image": "images/PX0612CWRU-ROA.png"
         },
         {
+            "id": "PX0811CWRU/RB/NR",
+            "name": "Toshiba 8,000/12,000 BTU 115-VOLT Smart Portable AC, White, RB, No Remote",
+            "category": "Portable AC",
+            "parent_category": "Climate Control",
+            "sub_category": "Portable AC",
+            "price": "240.00",
+            "available": 64,
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
             "id": "PX0811CWRU/ROA",
             "name": "Toshiba 8,000/12,000 BTU 115-VOLT Smart Portable AC, White, RB",
             "category": "Portable AC",
@@ -6173,6 +6173,16 @@
             "image": "images/PX0811CWRU-ROA.png"
         },
         {
+            "id": "PX0811CWRU/ROA/NR",
+            "name": "Toshiba 8,000/12,000 BTU 115-VOLT Smart Portable AC, White, RB, No Remote",
+            "category": "Portable AC",
+            "parent_category": "Climate Control",
+            "sub_category": "Portable AC",
+            "price": "240.00",
+            "available": 36,
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
             "id": "PX0812CWRU/ROA",
             "name": "Toshiba 8,000 (DOE) BTU Portable Air Conditioner, Cools 350 sq. ft., RB",
             "category": "Portable AC",
@@ -6181,6 +6191,16 @@
             "price": "299.00",
             "available": 36,
             "image": "images/PX0812CWRU-ROA.png"
+        },
+        {
+            "id": "PX0812CWRU/ROA/NR",
+            "name": "Toshiba 8,000 (DOE) BTU Portable Air Conditioner, Cools 350 sq. ft., RB, No remote",
+            "category": "Portable AC",
+            "parent_category": "Climate Control",
+            "sub_category": "Portable AC",
+            "price": "299.00",
+            "available": 13,
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
         },
         {
             "id": "S-15051",
@@ -6253,6 +6273,16 @@
             "image": "images/VPMS05BWT-ROA.png"
         },
         {
+            "id": "VPMS05BWT/ROA/NR",
+            "name": "Vissani 5000 BTU115V Portable Air Conditioner/Dehumidifier, RB, No Remote",
+            "category": "Portable AC",
+            "parent_category": "Climate Control",
+            "sub_category": "Portable AC",
+            "price": "289.00",
+            "available": 36,
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
             "id": "VPQS05BWT/X",
             "name": "Vissani 5000 BTU 115V Portable Air Conditioner/Dehumidifier",
             "category": "Portable AC",
@@ -6260,7 +6290,7 @@
             "sub_category": "Portable AC",
             "price": "289.00",
             "available": 108,
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/VPQS05BWT-X.png"
         },
         {
             "id": "FPB2225K",
@@ -6309,7 +6339,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Pressure Cookers",
             "price": "35.00",
-            "available": 98,
+            "available": 92,
             "image": "images/1945.png"
         },
         {
@@ -6349,7 +6379,7 @@
             "parent_category": "Audio",
             "sub_category": "Radios",
             "price": "13.00",
-            "available": 23,
+            "available": 18,
             "image": "images/BT-17-BLK.png"
         },
         {
@@ -6359,7 +6389,7 @@
             "parent_category": "Audio",
             "sub_category": "Radios",
             "price": "13.00",
-            "available": 39,
+            "available": 34,
             "image": "images/BT-17-BLU.png"
         },
         {
@@ -6369,7 +6399,7 @@
             "parent_category": "Audio",
             "sub_category": "Radios",
             "price": "13.00",
-            "available": 39,
+            "available": 34,
             "image": "images/BT-17-RED.png"
         },
         {
@@ -6399,7 +6429,7 @@
             "parent_category": "Audio",
             "sub_category": "Radios",
             "price": "45.00",
-            "available": 50,
+            "available": 48,
             "image": "images/J-230BT-SIL.png"
         },
         {
@@ -6479,7 +6509,7 @@
             "parent_category": "Audio",
             "sub_category": "Radios",
             "price": "13.00",
-            "available": 76,
+            "available": 72,
             "image": "images/R-24.png"
         },
         {
@@ -6489,7 +6519,7 @@
             "parent_category": "Audio",
             "sub_category": "Radios",
             "price": "15.00",
-            "available": 169,
+            "available": 128,
             "image": "images/R-3.png"
         },
         {
@@ -6499,7 +6529,7 @@
             "parent_category": "Audio",
             "sub_category": "Radios",
             "price": "25.00",
-            "available": 31,
+            "available": 27,
             "image": "images/R-333BT-BLK.png"
         },
         {
@@ -6541,26 +6571,6 @@
             "price": "28.00",
             "available": 1,
             "image": "images/R-334BT-BLU.png"
-        },
-        {
-            "id": "R-334BT-RED",
-            "name": "QFX Solar Rechargeable AM/FM/SW BT Radio + Flashlight + Floodlight, Red",
-            "category": "Radios",
-            "parent_category": "Audio",
-            "sub_category": "Radios",
-            "price": "28.00",
-            "available": 4,
-            "image": "images/R-334BT-RED.png"
-        },
-        {
-            "id": "R-34",
-            "name": "QFX Rechargeable Pocket Size AM/FM Radio with LED Flashlight + Earphone",
-            "category": "Radios",
-            "parent_category": "Audio",
-            "sub_category": "Radios",
-            "price": "7.50",
-            "available": 6,
-            "image": "images/R-34.png"
         },
         {
             "id": "R-42BT",
@@ -6699,7 +6709,7 @@
             "parent_category": "Electronics",
             "sub_category": "Remotes",
             "price": "5.00",
-            "available": 200,
+            "available": 190,
             "image": "images/REM-30R.png"
         },
         {
@@ -6719,7 +6729,7 @@
             "parent_category": "Electronics",
             "sub_category": "Remotes",
             "price": "7.00",
-            "available": 218,
+            "available": 212,
             "image": "images/SRP2024R-27.png"
         },
         {
@@ -6739,7 +6749,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Rice Cookers",
             "price": "22.00",
-            "available": 27,
+            "available": 23,
             "image": "images/CE23201.png"
         },
         {
@@ -6749,7 +6759,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Rice Cookers",
             "price": "26.00",
-            "available": 7,
+            "available": 3,
             "image": "images/CE23219.png"
         },
         {
@@ -6759,7 +6769,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Rice Cookers",
             "price": "26.00",
-            "available": 122,
+            "available": 110,
             "image": "images/IM-4110CR.png"
         },
         {
@@ -6809,7 +6819,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Rice Cookers",
             "price": "43.00",
-            "available": 55,
+            "available": 53,
             "image": "images/TS-480S.png"
         },
         {
@@ -6819,7 +6829,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Rice Cookers",
             "price": "25.00",
-            "available": 12,
+            "available": 8,
             "image": "images/TS-700S.png"
         },
         {
@@ -6839,7 +6849,7 @@
             "parent_category": "Personal Care",
             "sub_category": "Shavers",
             "price": "7.50",
-            "available": 150,
+            "available": 138,
             "image": "images/CXE1-1008-WM1.png"
         },
         {
@@ -6869,7 +6879,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Skillets",
             "price": "35.00",
-            "available": 13,
+            "available": 11,
             "image": "images/SK-65.png"
         },
         {
@@ -6879,7 +6889,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Slow Cookers",
             "price": "23.00",
-            "available": 12,
+            "available": 10,
             "image": "images/SC-130S.png"
         },
         {
@@ -7339,7 +7349,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Toaster Ovens",
             "price": "65.00",
-            "available": 4,
+            "available": 2,
             "image": "images/WTO1-1001-BLK.png"
         },
         {
@@ -7423,16 +7433,6 @@
             "image": "images/WTO1-1022-WHT.png"
         },
         {
-            "id": "9243-4501",
-            "name": "WAHL HomeCut Combo 23-Pc Complete Haircutting Kit",
-            "category": "Trimmers",
-            "parent_category": "Personal Care",
-            "sub_category": "Trimmers",
-            "price": "35.00",
-            "available": 4,
-            "image": "images/9243-4501.png"
-        },
-        {
             "id": "9314-300",
             "name": "Wahl Quick Cut 10-Pc Haircutting Kit",
             "category": "Trimmers",
@@ -7441,16 +7441,6 @@
             "price": "18.00",
             "available": 100,
             "image": "images/9314-300.png"
-        },
-        {
-            "id": "9916-817",
-            "name": "Wahl Beard with Self-Sharpening Carbon Steel Blades",
-            "category": "Trimmers",
-            "parent_category": "Personal Care",
-            "sub_category": "Trimmers",
-            "price": "27.00",
-            "available": 1,
-            "image": "images/9916-817.png"
         },
         {
             "id": "CBK1-6001-TIN",
@@ -7469,7 +7459,7 @@
             "parent_category": "Personal Care",
             "sub_category": "Trimmers",
             "price": "5.50",
-            "available": 112,
+            "available": 106,
             "image": "images/CXT1-3500-WM1.png"
         },
         {
@@ -7479,7 +7469,7 @@
             "parent_category": "Personal Care",
             "sub_category": "Trimmers",
             "price": "15.00",
-            "available": 457,
+            "available": 451,
             "image": "images/HC244NGB.png"
         },
         {
@@ -7509,7 +7499,7 @@
             "parent_category": "Home & Office",
             "sub_category": "Vacuums",
             "price": "10.00",
-            "available": 332,
+            "available": 322,
             "image": "images/NV-09163.png"
         },
         {
