@@ -1,5 +1,5 @@
 {
-    "last_updated": "December 25, 2026 - 1:13 PM EST",
+    "last_updated": "December 27, 2026 - 1:06 PM EST",
     "publish_pricing": true,
     "items": [
         {
@@ -3793,6 +3793,16 @@
             "image": "images/CXT1-3500-HYP.png"
         },
         {
+            "id": "CXT1-6002-HYP",
+            "name": "Xtreme Cutting Edge Rechargeable Hypoallergenic T-Blade Zero Gapped Trimmer",
+            "category": "Grooming",
+            "parent_category": "Personal Care",
+            "sub_category": "Grooming",
+            "price": "12.00",
+            "available": 2,
+            "image": "images/CXT1-6002-HYP.png"
+        },
+        {
             "id": "NV-09586",
             "name": "PRESCOTT & TAYLOR Professional Rechargeable Hair Trimmer",
             "category": "Grooming",
@@ -5379,7 +5389,7 @@
             "parent_category": "Major Appliances",
             "sub_category": "Laundry",
             "price": "275.00",
-            "available": 87,
+            "available": 85,
             "image": "images/FW35-1508.png"
         },
         {
@@ -5389,7 +5399,7 @@
             "parent_category": "Major Appliances",
             "sub_category": "Laundry",
             "price": "300.00",
-            "available": 90,
+            "available": 88,
             "image": "images/FW50-518A.png"
         },
         {
@@ -5399,7 +5409,7 @@
             "parent_category": "Major Appliances",
             "sub_category": "Laundry",
             "price": "330.00",
-            "available": 44,
+            "available": 43,
             "image": "images/FW70-1558L.png"
         },
         {
@@ -5689,7 +5699,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Microwaves",
             "price": "95.00",
-            "available": 8,
+            "available": 6,
             "image": "images/MT09V1B.png"
         },
         {
@@ -6559,7 +6569,7 @@
             "parent_category": "Audio",
             "sub_category": "Radios",
             "price": "8.00",
-            "available": 200,
+            "available": 197,
             "image": "images/R-71.png"
         },
         {
@@ -6719,7 +6729,7 @@
             "parent_category": "Small Kitchen Appliances",
             "sub_category": "Rice Cookers",
             "price": "22.00",
-            "available": 23,
+            "available": 20,
             "image": "images/CE23201.png"
         },
         {
@@ -7411,6 +7421,16 @@
             "price": "18.00",
             "available": 100,
             "image": "images/9314-300.png"
+        },
+        {
+            "id": "9916-817",
+            "name": "Wahl Beard with Self-Sharpening Carbon Steel Blades",
+            "category": "Trimmers",
+            "parent_category": "Personal Care",
+            "sub_category": "Trimmers",
+            "price": "27.00",
+            "available": 1,
+            "image": "images/9916-817.png"
         },
         {
             "id": "CBK1-6001-TIN",
